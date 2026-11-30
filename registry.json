@@ -1807,11 +1807,11 @@
     {
       "name": "bills",
       "display_name": "Bills",
-      "version": "0.3.0",
-      "description": "Supplier bills, approvals and recorded payments, with source obligations, credits, refunds and reversals. v0.3.0 adds a Spending dashboard widget for project and All projects Home: spent this month and over the period, bills to pay and overdue, spending per month, and top vendors, with spending by project across projects. Agent project grants allow a global Bills install to work in chosen or all editable projects. Includes PDF and image OCR, partial payments, durable retry keys and supporting documents. Creating a bill never pays it.",
+      "version": "0.4.0",
+      "description": "Supplier bills, approvals and recorded payments, with source obligations, credits, refunds and reversals. v0.4.0 makes money events reliable: payment, refund and reversal amounts on events with stable event IDs, events for bills created already paid, delivery through a transactional outbox, and an operator route to republish past payments. Includes the Spending dashboard widget for project and All projects Home. Agent project grants allow a global Bills install to work in chosen or all editable projects. Includes PDF and image OCR, partial payments, durable retry keys and supporting documents. Creating a bill never pays it.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/bills",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/bills/v0.3.0/mcp/bills/apteva.yaml",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/bills/v0.4.0/mcp/bills/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/bills/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
