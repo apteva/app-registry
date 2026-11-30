@@ -969,12 +969,12 @@
     {
       "name": "code",
       "display_name": "Apteva Code",
-      "version": "0.21.1",
-      "description": "Project-scoped source repositories with native revisions, branches, tags and restore that require no Git remote. Agents can import single-file blobs with exact bytes and SHA-256-guarded overwrites, preview ZIP imports, and apply reviewed patches through MCP. Optional Git synchronization accepts branches, tags and reachable commits. Connected Workspaces provide isolated execution and previews. Tool descriptions and the exported /code skill distinguish previews from optional Git auto-sync: ordinary editing and running need no commit or checkpoint. The skill also covers building connected apps with the Apteva Web SDK, including CRM reads and writes. Native history adds undo, three-way branch merges, blame, change requests with protected branches, and remotes. Git-backed repositories can create, push and delete tags and branches and open pull requests; agents merge a pull request only after a person approves its current head. v0.21.1 adds a Git & runs tab for pull requests, branches, tags, command runs and activity.",
+      "version": "0.21.2",
+      "description": "Project-scoped source repositories with native revisions, branches, tags and restore that require no Git remote. Agents can import single-file blobs with exact bytes and SHA-256-guarded overwrites, preview ZIP imports, and apply reviewed patches through MCP. Optional Git synchronization accepts branches, tags and reachable commits. Connected Workspaces provide isolated execution and previews. Tool descriptions and the exported /code skill distinguish previews from optional Git auto-sync: ordinary editing and running need no commit or checkpoint. The skill also covers building connected apps with the Apteva Web SDK, including CRM reads and writes. Native history adds undo, three-way branch merges, blame, change requests with protected branches, and remotes. Git-backed repositories can create, push and delete tags and branches and open pull requests; agents merge a pull request only after a person approves its current head. A Git & runs tab shows pull requests, branches, tags, command runs and activity. v0.21.2 replaces a destroyed linked workspace and resumes an expired one, so runs no longer get stuck.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/code/v0.21.1/mcp/code",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/code/v0.21.1/mcp/code/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/code/v0.21.1/mcp/code/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/code/v0.21.2/mcp/code",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/code/v0.21.2/mcp/code/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/code/v0.21.2/mcp/code/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "code",
