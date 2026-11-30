@@ -1581,8 +1581,8 @@
     {
       "name": "billing",
       "display_name": "Billing",
-      "version": "0.14.0",
-      "description": "Customers, local invoices, payments, refunds, reusable payment methods, issuer snapshots, and PDF/HTML rendering. v0.14.0 marks read-only tools so multi-project agent grants can run them across every allowed project, names the project on catalog price lookups from a global install, and includes 0.13.2's expiring signed invoice PDF links through linked Storage. Requires Apteva server 0.27.4 or newer.",
+      "version": "0.15.0",
+      "description": "Customers, local invoices, payments, refunds, reusable payment methods, issuer snapshots, and PDF/HTML rendering. v0.15.0 adds a Revenue dashboard widget for project and All projects Home: revenue this month and over the period, outstanding and overdue balances, and net revenue per month, with revenue by project across projects. Requires Apteva server 0.27.4 or newer.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/billing",
       "manifest_url": "https://raw.githubusercontent.com/apteva/apps/main/mcp/billing/apteva.yaml",
@@ -1598,7 +1598,7 @@
       ],
       "official": true,
       "category": "finance",
-      "updated_at": "2026-11-30T12:00:00Z"
+      "updated_at": "2026-11-30T14:00:00Z"
     },
     {
       "name": "catalog",
