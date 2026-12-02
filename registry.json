@@ -550,8 +550,8 @@
     {
       "name": "notes",
       "display_name": "Notes",
-      "version": "0.3.2",
-      "description": "Simple searchable notes for Apteva agents and human teams. Capture customer ideas, meeting notes, research snippets, decisions, and follow-ups in your own folders, with lightweight kinds, tags, and source metadata. Apple Notes style page: a date-grouped list, an autosaving full-width editor, and a phone-friendly list-to-note view. v0.3.0 adds folders you create yourself (agents can file notes by folder name). v0.3.2 caps note lists at 500 instead of falling back to 100.",
+      "version": "0.4.0",
+      "description": "Simple searchable notes for Apteva agents and human teams. Capture customer ideas, meeting notes, research snippets, decisions, and follow-ups in your own folders, with lightweight kinds, tags, and source metadata. Apple Notes style page: a date-grouped list, an autosaving full-width editor, and a phone-friendly list-to-note view. v0.3.0 adds folders you create yourself (agents can file notes by folder name). v0.3.2 caps note lists at 500 instead of falling back to 100. v0.4.0 imports pages from a connected Notion workspace (needs Apteva 0.100.38 or later).",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/notes",
       "manifest_url": "https://raw.githubusercontent.com/apteva/apps/main/mcp/notes/apteva.yaml",
