@@ -1980,12 +1980,12 @@
     {
       "name": "instances",
       "display_name": "Instances",
-      "version": "0.21.0",
-      "description": "Compute-host inventory, lifecycle and Server-managed deployments. v0.21.0 moves larger apps: the snapshot ceiling rises from 16 GiB to 1 TiB (default 8 GiB), the file limit is configurable, and Instances' archive cache is counted before the Server stops an app, so a move that cannot fit is refused first. Keeps v0.20.0 apps on registered machines, v0.19.0 public SSH and v0.18.0 Macs and reverse tunnels.",
+      "version": "0.21.1",
+      "description": "Compute-host inventory, lifecycle and Server-managed deployments. v0.21.1 lets reverse tunnels use servers whose AllowUsers already admits apteva-tunnel (including user@host entries), checking every AllowUsers/AllowGroups/DenyUsers/DenyGroups entry the way sshd does. Keeps v0.21.0 larger moves, v0.20.0 apps on registered machines, v0.19.0 public SSH and v0.18.0 Macs and reverse tunnels.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/instances/v0.21.0/mcp/instances",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/instances/v0.21.0/mcp/instances/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/instances/v0.21.0/mcp/instances/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/instances/v0.21.1/mcp/instances",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/instances/v0.21.1/mcp/instances/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/instances/v0.21.1/mcp/instances/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "compute",
