@@ -1732,11 +1732,11 @@
     {
       "name": "commerce",
       "display_name": "Commerce",
-      "version": "0.10.0",
-      "description": "Multi-store commerce orchestration for Apteva. Connects independent Catalog, Inventory, Checkout, Billing, Orders, and optional Content and Ads apps; includes provider-specific Printful, Printify, Prodigi, BigBuy, and CJ Dropshipping adapters. v0.9.0 makes storefront measurement provider-neutral: Meta Pixels and Google conversion actions are offered side by side, a store can run both at once, and the storefront drives every provider through one canonical, consent-gated event vocabulary. v0.9.1 validates CJ Dropshipping catalog responses so silently ignored page-size, keyword, and price filters surface as errors instead of mismatched products. v0.10.0 adds authorized partial and full Stripe refunds through Commerce with durable duplicate protection, retry recovery, and reconciled sale/payment outcomes. Requires Billing v0.13.0 or newer; Billing remains the refund executor.",
+      "version": "0.13.0",
+      "description": "Multi-store commerce orchestration for Apteva. Connects independent Catalog, Inventory, Checkout, Billing, Orders, and optional Content and Ads apps; includes provider-specific Printful, Printify, Prodigi, BigBuy, and CJ Dropshipping adapters. v0.9.0 makes storefront measurement provider-neutral: Meta Pixels and Google conversion actions are offered side by side, a store can run both at once, and the storefront drives every provider through one canonical, consent-gated event vocabulary. v0.9.1 validates CJ Dropshipping catalog responses so silently ignored page-size, keyword, and price filters surface as errors instead of mismatched products. v0.10.0 adds authorized partial and full Stripe refunds through Commerce with durable duplicate protection, retry recovery, and reconciled sale/payment outcomes. Requires Billing v0.13.0 or newer; Billing remains the refund executor. v0.12.0 imports a Shopify catalogue from the Imports tab: products become Catalog products and draft listings, variant prices, collections and stock per location come across, and re-imports update in place without publishing. v0.13.0 adds two dashboard Home widgets, Sales (net revenue, orders, average order, margin and best sellers over 7, 30 or 90 days) and Orders to handle (paid orders stuck on a failed follow-up, a supplier order to review, failed or late, or an unconfirmed refund). Requires Apteva 0.100.38 or newer.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/commerce",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/commerce/v0.10.0/mcp/commerce/apteva.yaml",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/commerce/v0.13.0/mcp/commerce/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/commerce/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
@@ -1759,7 +1759,7 @@
       ],
       "official": true,
       "category": "finance",
-      "updated_at": "2026-10-27T10:39:15Z"
+      "updated_at": "2026-12-02T12:00:00Z"
     },
     {
       "name": "creators",
