@@ -2599,12 +2599,12 @@
     {
       "name": "streaming",
       "display_name": "Streaming",
-      "version": "0.3.0",
-      "description": "Live ingest and HLS packaging for sibling Apteva apps. Owns RTMP ingest, ffmpeg-driven HLS segmentation, recording-to-MP4, viewer heartbeats, signed playback, retention, and synthetic load testing. v0.3.0 finalizes recordings consistently across disconnect, restart, and shutdown; preserves media during key rotation; scopes playback signatures by URL kind; supports shared-egress viewers safely; extends live playback lifetimes; and writes replay manifests from measured segment durations. Signed URLs issued by v0.2 must be reissued.",
+      "version": "0.4.0",
+      "description": "Live RTMP ingest, HLS playback, optional MP4 recording and independent RTMP(S) destinations. Each destination has encrypted publishing credentials, health metrics and automatic retry. Continuous channels recover after publisher disconnects and sidecar restarts and retain a configurable rolling HLS replay.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/main/mcp/streaming",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/main/mcp/streaming/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/streaming/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/streaming/v0.4.0/mcp/streaming",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/streaming/v0.4.0/mcp/streaming/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/streaming/v0.4.0/mcp/streaming/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "streaming",
@@ -2615,7 +2615,8 @@
         "infrastructure"
       ],
       "official": true,
-      "category": "infrastructure"
+      "category": "infrastructure",
+      "updated_at": "2026-12-03T07:18:15Z"
     },
     {
       "name": "tickets",
