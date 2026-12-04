@@ -765,12 +765,12 @@
     {
       "name": "computer",
       "display_name": "Computer",
-      "version": "0.18.0",
-      "description": "Browser and physical mobile automation with persistent session views. Android native_tap and native_read take native_container: an ITEM >> PART target is resolved inside the one list entry containing ITEM, so the same control repeated in every feed entry (Comment, Like) can be told apart; native_scroll_to with native_rows=items does the same. Retains native_read_list (items, clickable or text across screens), Unicode native_replace up to 4096 bytes, upload_file phase reporting, video_frames, Android selection, element reads, page diagnostics, masked screenshots, guarded native iOS and Android input, browser recovery and session views.",
+      "version": "0.18.1",
+      "description": "Browser and physical mobile automation with persistent session views. Native screen waits report their own timeouts during screen reads. Android native input recognizes autocomplete and search fields. Android native_tap and native_read take native_container: an ITEM >> PART target is resolved inside the one list entry containing ITEM, so the same control repeated in every feed entry (Comment, Like) can be told apart; native_scroll_to with native_rows=items does the same. Retains native_read_list (items, clickable or text across screens), Unicode native_replace up to 4096 bytes, upload_file phase reporting, video_frames, Android selection, element reads, page diagnostics, masked screenshots, guarded native iOS and Android input, browser recovery and session views.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/computer/v0.18.0/mcp/computer",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/computer/v0.18.0/mcp/computer/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/computer/v0.18.0/mcp/computer/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/computer/v0.18.1/mcp/computer",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/computer/v0.18.1/mcp/computer/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/computer/v0.18.1/mcp/computer/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "browser",
@@ -779,7 +779,7 @@
       ],
       "official": true,
       "category": "ui",
-      "updated_at": "2026-12-02T14:30:26Z"
+      "updated_at": "2026-12-04T12:56:45Z"
     },
     {
       "name": "screenshots",
