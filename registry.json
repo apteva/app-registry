@@ -1203,8 +1203,8 @@
     {
       "name": "bookings",
       "display_name": "Bookings",
-      "version": "0.4.0",
-      "description": "Calendly-style booking links for client meetings. Booking types define availability, duration, conflict and destination calendars, and meeting location. Bookings reads free slots from Calendar, creates the booked Calendar event, optionally creates a Calls room, can attach invitees and log every booking change to CRM, publishes booking created, rescheduled, cancelled, completed and no-show events for Processes triggers, and provides a Home widget for upcoming booked calls with quick host access.",
+      "version": "0.5.0",
+      "description": "Calendly-style booking links for client meetings. Booking types define availability, duration, conflict and destination calendars, meeting location, and intake questions. Bookings reads free slots from Calendar, creates the booked Calendar event, optionally creates a Calls room, can attach invitees and log every booking change to CRM, emails invitees through Messaging (confirmation with calendar invite, reminders 24 hours and 1 hour before, reschedule and cancel notices) from a sender and language set per booking type, publishes booking created, rescheduled, cancelled, completed and no-show events for Processes triggers, and provides a Home widget for upcoming booked calls with quick host access.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/bookings",
       "manifest_url": "https://raw.githubusercontent.com/apteva/apps/main/mcp/bookings/apteva.yaml",
