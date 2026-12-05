@@ -627,12 +627,12 @@
     {
       "name": "health",
       "display_name": "Health",
-      "version": "0.1.1",
-      "description": "Personal health log — weight, sleep, mood, heart rate, blood pressure, workouts. One flexible time-series table for any numeric metric plus a workouts list. Agent ingests natural-language one-liners ('weight 78.4', 'ran 5k 26min', 'bp 122/78') via health_log; the panel charts pinned kinds and lists recent sessions. v0.2 will add device sync (Apple Health, Oura, Garmin). v0.1.1 adds Health's adaptive themed icon and updates the app to the current Apteva app SDK.",
+      "version": "0.2.0",
+      "description": "Personal health metrics, reusable exercises, workout templates and live session logging. Track sets, reps, bodyweight, added load, assistance, intervals, holds and custom measurements. Compare exercise history across workouts and set activity goals.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/health",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/main/mcp/health/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/health/ui/icon.svg",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/health/v0.2.0/mcp/health/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/health/v0.2.0/mcp/health/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "health",
