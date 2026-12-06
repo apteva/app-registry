@@ -867,11 +867,11 @@
     {
       "name": "storage",
       "display_name": "Storage",
-      "version": "0.15.0",
-      "description": "File storage with virtual folders, scoped sharing, and local or S3-compatible backends. Storage 0.15.0 adds a hideable upload queue with per-file status, cancellation, and retry. The dashboard lists 25 items per page by default with numbered navigation, natural filename sorting, and lazy image thumbnails. Supported video files can display a still frame when FFmpeg is available. Includes agent file previews, an ordered file change feed, and id-cursor discovery.",
+      "version": "0.15.1",
+      "description": "File storage with virtual folders, scoped sharing, and local or S3-compatible backends. Storage 0.15.1 supports dashboard thumbnails for JPEGs up to 32 megapixels and adds a selection mode for bulk move, delete, and visibility changes. Select files across pages, confirm deletion, and retry files whose operation could not be confirmed. Includes the upload queue, natural filename sorting, agent file previews, and the file change feed.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/storage",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/storage/v0.15.0/mcp/storage/apteva.yaml",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/storage/v0.15.1/mcp/storage/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/storage/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
@@ -882,7 +882,7 @@
       ],
       "official": true,
       "category": "storage",
-      "updated_at": "2026-12-06T13:34:27Z"
+      "updated_at": "2026-12-06T14:15:11Z"
     },
     {
       "name": "tables",
