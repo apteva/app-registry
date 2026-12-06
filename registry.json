@@ -2008,12 +2008,12 @@
     {
       "name": "compute",
       "display_name": "Compute",
-      "version": "0.6.0",
-      "description": "Prioritized job queue for bound Apteva apps. Runs isolated shell jobs in Containers and structured invocations through HTTP workers, Instances tunnels, or RunPod. Managed RunPod queue targets support provisioning and reconciling deployments, observing worker scale-down, and retiring endpoints after draining jobs.",
+      "version": "0.7.0",
+      "description": "Prioritized job queue for bound Apteva apps. Runs isolated shell jobs in Containers and structured invocations through HTTP workers, Instances tunnels, or RunPod. Managed RunPod targets support queue and direct deployments, worker scale-down, and retirement after draining accepted jobs.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/compute/v0.6.0/mcp/compute",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/compute/v0.6.0/mcp/compute/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/compute/v0.6.0/mcp/compute/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/compute/v0.7.0/mcp/compute",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/compute/v0.7.0/mcp/compute/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/compute/v0.7.0/mcp/compute/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "compute",
@@ -2023,7 +2023,7 @@
       ],
       "official": true,
       "category": "infrastructure",
-      "updated_at": "2026-12-06T14:19:52Z"
+      "updated_at": "2026-12-06T14:41:17Z"
     },
     {
       "name": "containers",
