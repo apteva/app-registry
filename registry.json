@@ -2008,22 +2008,22 @@
     {
       "name": "compute",
       "display_name": "Compute",
-      "version": "0.1.1",
-      "description": "Shared transient compute queue for Apteva apps. Apps submit short-lived resource-heavy jobs, and Compute serializes them across local or remote hosts with priority, ownership, timeout, cancellation, and run history. It is the resource scheduler layer between high-level apps such as Media/Composer and low-level host providers such as Instances. v0.1.1 adds Compute's adaptive themed icon and updates the app to the current Apteva app SDK.",
+      "version": "0.2.0",
+      "description": "Prioritized queue for short-lived shell jobs submitted by trusted Apteva apps. Runs each job in its own hardened, network-disabled local Containers workload. The project dashboard shows waiting jobs, active runs, outcomes and captured output, with cancellation controls. Includes job recovery after restart and retry-safe queue events. Requires Containers 0.8.3 or later and local Docker.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/main/mcp/compute",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/main/mcp/compute/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/compute/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/compute/v0.2.0/mcp/compute",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/compute/v0.2.0/mcp/compute/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/compute/v0.2.0/mcp/compute/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "compute",
         "queue",
         "workloads",
-        "render",
         "infrastructure"
       ],
       "official": true,
-      "category": "infrastructure"
+      "category": "infrastructure",
+      "updated_at": "2026-12-06T09:39:43Z"
     },
     {
       "name": "containers",
