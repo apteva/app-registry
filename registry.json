@@ -1142,8 +1142,8 @@
     {
       "name": "persona-studio",
       "display_name": "Persona Studio",
-      "version": "0.1.22",
-      "description": "Virtual influencer and reusable persona workspace. Owns consistent identities, style profiles, Storage-backed references, reusable items/products/props/locations, voice and avatar identity, campaigns, generated assets, cache keys, and Composer handoffs while Media Studio remains the provider-neutral generator. v0.1.21 makes persona video generation strictly reference-to-video: it requires visual references, selects or validates only reference-to-video models, honors live model limits, prioritizes weighted faces and selected item images, previews the exact references sent, and uses Media Studio's generic source_images contract. v0.1.22 adds Persona Studio's adaptive themed icon and updates the app to the current Apteva app SDK.",
+      "version": "0.3.0",
+      "description": "Virtual influencer and reusable persona workspace. Owns consistent identities, style profiles, Storage-backed references, reusable items/products/props/locations, voice and avatar identity, campaigns, generated assets, cache keys, and Composer handoffs while Media Studio remains the provider-neutral generator. v0.1.21 makes persona video generation strictly reference-to-video: it requires visual references, selects or validates only reference-to-video models, honors live model limits, prioritizes weighted faces and selected item images, previews the exact references sent, and uses Media Studio's generic source_images contract. v0.1.22 adds Persona Studio's adaptive themed icon and updates the app to the current Apteva app SDK. v0.2.0 adds Song, Image video, and Full clip exports on each canonical Composer composition. v0.3.0 forwards brand_id and production_profile to Media Studio so generations follow the brand's Editorial production profile, and revalidates every brand-policy reuse instead of serving it from cache.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/persona-studio",
       "manifest_url": "https://raw.githubusercontent.com/apteva/apps/main/mcp/persona-studio/apteva.yaml",
