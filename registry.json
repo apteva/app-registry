@@ -1516,12 +1516,12 @@
     {
       "name": "backup",
       "display_name": "Backup",
-      "version": "0.3.9",
-      "description": "Verified, optionally encrypted backups for Apteva platform data, local Fleet tenants, app data from bound apps, and selected folders on registered macOS/Linux instances. v0.3.9 runs each app's own backup tools for app data (Database: db_backup, db_backups_list, db_backup_restore) instead of new export tools. v0.3.8 adds the app_data scope (consistent exports from bound apps such as Database), makes restore panel-only for agents, replaces the fixed 2-hour limit with a no-progress deadline, cleans crash leftovers, and fixes restore dialog focus and retention input. v0.3.6 adds optional Instances integration with native Go workers, streamed archives, durable retries, isolated retention, and replacement-host restore. v0.3.7 adds durable queued Run now, cancellation-aware validation, aligned archive limits, disk and Linux/container-memory headroom checks, long snapshot-preparation deadlines, and bounded adaptive S3 multipart upload. Platform server streaming/concurrency changes are a separate release.",
+      "version": "0.3.10",
+      "description": "Verified, optionally encrypted backups for Apteva platform data, local Fleet tenants, app data from bound apps, and selected folders on registered macOS/Linux instances. v0.3.10 reads which tools to run from tags in the provider's own manifest (io.apteva/backup: start, status, restore). v0.3.9 runs each app's own backup tools for app data instead of new export tools. v0.3.8 adds the app_data scope (consistent exports from bound apps such as Database), makes restore panel-only for agents, replaces the fixed 2-hour limit with a no-progress deadline, cleans crash leftovers, and fixes restore dialog focus and retention input. v0.3.6 adds optional Instances integration with native Go workers, streamed archives, durable retries, isolated retention, and replacement-host restore. v0.3.7 adds durable queued Run now, cancellation-aware validation, aligned archive limits, disk and Linux/container-memory headroom checks, long snapshot-preparation deadlines, and bounded adaptive S3 multipart upload. Platform server streaming/concurrency changes are a separate release.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/backup",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/backup/v0.3.9/mcp/backup/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/backup/v0.3.9/mcp/backup/ui/icon.svg",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/backup/v0.3.10/mcp/backup/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/backup/v0.3.10/mcp/backup/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "backup",
