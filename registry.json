@@ -1328,12 +1328,12 @@
     {
       "name": "whatsapp-web",
       "display_name": "WhatsApp Web",
-      "version": "0.2.1",
-      "description": "Linked-device WhatsApp provider for WhatsApp and WhatsApp Business app accounts. Pair with a QR code, send and receive one-to-one text messages through WhatsApp Web, and expose provider-shaped tools for Messaging integration. This is not the official WhatsApp Business Platform API. v0.2.0 makes pairing work again (updated WhatsApp client, QR that stays live and refreshes), shows phone numbers for all contacts, ignores groups and status updates, checks recipients are on WhatsApp before sending, and installs per project. v0.2.1 uses the standard Apteva app icon.",
+      "version": "0.3.0",
+      "description": "Linked-device WhatsApp provider for WhatsApp and WhatsApp Business app accounts. Pair with a QR code, send and receive one-to-one and group text messages through WhatsApp Web, and expose provider-shaped tools for Messaging integration. This is not the official WhatsApp Business Platform API. v0.3.0 adds groups: group messages are stored with the group name and sender, announced on their own group_message.received event (with mentions_me), listed with whatsapp_web_groups, and send_whatsapp accepts a group JID. Status updates, broadcast lists and channels are ignored. Pairing works with the current WhatsApp client, phone numbers resolve for all contacts, and recipients are checked before sending.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/whatsapp-web/v0.2.1/mcp/whatsapp-web",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/whatsapp-web/v0.2.1/mcp/whatsapp-web/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/whatsapp-web/v0.2.1/mcp/whatsapp-web/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/whatsapp-web/v0.3.0/mcp/whatsapp-web",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/whatsapp-web/v0.3.0/mcp/whatsapp-web/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/whatsapp-web/v0.3.0/mcp/whatsapp-web/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "whatsapp",
