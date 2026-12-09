@@ -2722,12 +2722,12 @@
     {
       "name": "proposals",
       "display_name": "Proposals",
-      "version": "0.3.1",
-      "description": "Interactive client proposals with categorized scope, live pricing, private links, and revision history. Visual buttons let clients include, defer, or decline individual items or whole multi-select groups. Choose English (default) or French per proposal, with clean localized confirmation modals. Private client backlogs hold ideas and estimates for selective copying into drafts, with searchable CRM contact selection when linked. Includes a themed dashboard, MCP tools, optional CRM and Messaging integrations, and durable lifecycle events.",
+      "version": "0.3.2",
+      "description": "Interactive client proposals with categorized scope, live pricing, private links, and revision history. Visual buttons let clients include, defer, or decline individual items or whole multi-select groups. Choose English (default) or French per proposal, with clean localized confirmation modals. Agents can share or send the published revision without naming its revision ID. Private client backlogs hold ideas and estimates for selective copying into drafts, with searchable CRM contact selection when linked. Includes a themed dashboard, MCP tools, optional CRM and Messaging integrations, and durable lifecycle events.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/proposals/v0.3.1/mcp/proposals",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/proposals/v0.3.1/mcp/proposals/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/proposals/v0.3.1/mcp/proposals/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/proposals/v0.3.2/mcp/proposals",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/proposals/v0.3.2/mcp/proposals/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/proposals/v0.3.2/mcp/proposals/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "proposals",
@@ -2738,7 +2738,7 @@
       ],
       "official": true,
       "category": "productivity",
-      "updated_at": "2026-11-07T09:10:01Z"
+      "updated_at": "2026-12-09T12:00:00Z"
     },
     {
       "name": "credits",
