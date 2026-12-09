@@ -765,12 +765,12 @@
     {
       "name": "computer",
       "display_name": "Computer",
-      "version": "0.19.0",
-      "description": "Browser and physical mobile automation with persistent session views. Opening a phone another session holds returns a retryable mobile_device_busy result, and wait_seconds (up to 300) waits for the phone to free up. Native screen waits report their own timeouts during screen reads. Android native input recognizes autocomplete and search fields. Android native_tap and native_read take native_container: an ITEM >> PART target is resolved inside the one list entry containing ITEM, so the same control repeated in every feed entry (Comment, Like) can be told apart; native_scroll_to with native_rows=items does the same. Retains native_read_list (items, clickable or text across screens), Unicode native_replace up to 4096 bytes, upload_file phase reporting, video_frames, Android selection, element reads, page diagnostics, masked screenshots, guarded native iOS and Android input, browser recovery and session views.",
+      "version": "0.20.0",
+      "description": "Browser and physical mobile automation with persistent session views. Opening a phone another session holds returns a retryable mobile_device_busy result; wait_seconds (up to 300) waits in a per-phone line where the oldest waiter gets the phone first, across projects. Native screen waits report their own timeouts during screen reads. Android native input recognizes autocomplete and search fields. Android native_tap and native_read take native_container: an ITEM >> PART target is resolved inside the one list entry containing ITEM, so the same control repeated in every feed entry (Comment, Like) can be told apart; native_scroll_to with native_rows=items does the same. Retains native_read_list (items, clickable or text across screens), Unicode native_replace up to 4096 bytes, upload_file phase reporting, video_frames, Android selection, element reads, page diagnostics, masked screenshots, guarded native iOS and Android input, browser recovery and session views.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/computer/v0.19.0/mcp/computer",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/computer/v0.19.0/mcp/computer/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/computer/v0.19.0/mcp/computer/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/computer/v0.20.0/mcp/computer",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/computer/v0.20.0/mcp/computer/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/computer/v0.20.0/mcp/computer/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "browser",
@@ -779,7 +779,7 @@
       ],
       "official": true,
       "category": "ui",
-      "updated_at": "2026-12-09T12:00:00Z"
+      "updated_at": "2026-12-09T15:00:00Z"
     },
     {
       "name": "screenshots",
