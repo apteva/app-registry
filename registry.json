@@ -2,7 +2,7 @@
   "schema": "apteva-registry/v1",
   "name": "Apteva Apps",
   "description": "Curated registry of Apteva Apps. Each entry points at a manifest URL the platform can fetch + install.",
-  "updated_at": "2026-12-10T07:30:33Z",
+  "updated_at": "2026-12-10T07:37:37Z",
   "apps": [
     {
       "name": "operations",
@@ -1244,11 +1244,11 @@
     {
       "name": "social",
       "display_name": "Social",
-      "version": "0.24.20",
+      "version": "0.24.21",
       "description": "Schedule and publish across social platforms, manage comments, and compare account performance with profile, platform and date filters.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/social",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/social/v0.24.20/mcp/social/apteva.yaml",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/social/v0.24.21/mcp/social/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/social/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
