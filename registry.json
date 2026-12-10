@@ -2,7 +2,7 @@
   "schema": "apteva-registry/v1",
   "name": "Apteva Apps",
   "description": "Curated registry of Apteva Apps. Each entry points at a manifest URL the platform can fetch + install.",
-  "updated_at": "2026-12-10T08:25:16Z",
+  "updated_at": "2026-12-10T13:00:00Z",
   "apps": [
     {
       "name": "operations",
@@ -2827,6 +2827,26 @@
       "official": true,
       "category": "developer",
       "updated_at": "2026-11-26T12:30:00Z"
+    },
+    {
+      "name": "missions",
+      "display_name": "Missions",
+      "version": "0.2.0",
+      "description": "Bounded work for a team of agents. A mission has an outcome, checks that say when it is done, a budget, a lead agent and a judge. The lead builds the team; a separate judge scores each check. Budgets are targets the team manages: a total in tokens or dollars and a pace per hour or day, shown in every tool reply, with an optional hard stop.",
+      "author": "Apteva",
+      "repo": "https://github.com/apteva/apps/tree/main/mcp/missions",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/missions/v0.2.0/mcp/missions/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/missions/ui/icon.svg",
+      "icon_style": "monochrome",
+      "tags": [
+        "agents",
+        "orchestration",
+        "missions",
+        "teams",
+        "budgets"
+      ],
+      "official": true,
+      "category": "productivity"
     }
   ]
 }
