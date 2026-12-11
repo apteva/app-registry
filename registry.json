@@ -711,7 +711,7 @@
       "description": "Global agent-facing channel router with explicit channels, conversations, and messages tables; Dashboard Chat as a project channel, full-width panel, Inbox, ntfy.sh project channels, Telegram channels with webhook callbacks and inline buttons, optional inbound routing, generic app-bus events, and channel deletion from the panel. v0.6.1 adds Channels's adaptive themed icon and updates the app to the current Apteva app SDK.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/channels",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/channels/v0.6.0/mcp/channels/apteva.yaml",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/channels/v0.6.1/mcp/channels/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/channels/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
@@ -744,7 +744,7 @@
     {
       "name": "prospecting",
       "display_name": "Prospecting",
-      "version": "0.4.6",
+      "version": "0.4.4",
       "description": "Google Places discovery with HTML-first enrichment, bounded parallel qualification, target lead stopping and new-only discovery. Excludes vendor/recruitment contacts and prioritizes page-specific restaurant entity emails over hotel footer mailboxes; supports reviewed or automatic CRM handoff.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/prospecting/v0.4.4/mcp/prospecting",
