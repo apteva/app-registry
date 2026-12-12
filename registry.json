@@ -2831,11 +2831,11 @@
     {
       "name": "missions",
       "display_name": "Missions",
-      "version": "0.2.1",
+      "version": "0.3.0",
       "description": "Bounded work for a team of agents. A mission has an outcome, checks that say when it is done, a budget, a lead agent and a judge. The lead builds the team; a separate judge scores each check. Budgets are targets the team manages: a total in tokens or dollars and a pace per hour or day, shown in every tool reply, with an optional hard stop.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/missions",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/missions/v0.2.1/mcp/missions/apteva.yaml",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/missions/v0.3.0/mcp/missions/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/missions/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
