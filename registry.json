@@ -1434,11 +1434,11 @@
     {
       "name": "trading",
       "display_name": "Trading",
-      "version": "0.20.0",
-      "description": "Portfolio management and paper or broker-backed execution, with an authenticated agent paper desk, independent approvals, durable exits, experiment scorecards and exact USD crypto data. Automated strategies and research are provided by the separate Strategies app.",
+      "version": "0.21.0",
+      "description": "Portfolio management and paper or broker-backed execution. Includes dedicated paper futures accounts, margin, linked protective exits, delayed bar simulations and timestamped order-flow imports. Automated strategies and research use the Strategies app.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/trading",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/trading/v0.20.0/mcp/trading/apteva.yaml",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/trading/v0.21.0/mcp/trading/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/trading/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
@@ -1455,11 +1455,11 @@
     {
       "name": "strategies",
       "display_name": "Strategies",
-      "version": "0.4.2",
-      "description": "Rule-program strategies, from single-instrument trade rules to 500-symbol long/short books, with one engine for event backtests, validation suites and live assignments, plus pairs and momentum templates, scorecards and strategy performance. Requires Trading 0.20.0 or later for portfolios, market data and execution.",
+      "version": "0.5.0",
+      "description": "Rule programs for single instruments and multi-symbol books, event backtesting, validation and scheduling. Dedicated paper futures assignments support shorts, fixed risk, protective exits and per-bar features. Requires Trading 0.21.0 or later.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/strategies",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/strategies/v0.4.2/mcp/strategies/apteva.yaml",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/strategies/v0.5.0/mcp/strategies/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/strategies/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
