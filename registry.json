@@ -2,7 +2,7 @@
   "schema": "apteva-registry/v1",
   "name": "Apteva Apps",
   "description": "Curated registry of Apteva Apps. Each entry points at a manifest URL the platform can fetch + install.",
-  "updated_at": "2026-12-10T13:00:00Z",
+  "updated_at": "2026-12-12T11:24:18Z",
   "apps": [
     {
       "name": "operations",
@@ -492,12 +492,12 @@
     {
       "name": "processes",
       "display_name": "Processes",
-      "version": "0.34.0",
+      "version": "0.35.0",
       "description": "Create and run company procedures. Processes ensures its coordination tools are attached before dispatch; executors also need apps required by their steps. Assignments can choose which provider their workers run on. External reviewers rate finished runs and steps with scores, reason tags and rubrics; low scores and failed runs open a review queue, and quality is tracked per procedure version and executor. v0.20 simplifies the agent protocol: each step worker gets one brief with its instructions and earlier results and reports once with an outcome, and status changes are one tool per procedure, assignment and trigger; v0.20.1 shows steps as running while their worker works; v0.20.2 has the last step's agent write the run summary again. v0.21 lets agents find which app event can start an assignment, with suggested parameter mappings. v0.21.1 ranks by app and event names rather than procedure prose. v0.22 redesigns the dashboard widget: run details open in a modal with the run summary, steps and live thoughts and tool calls; v0.22.2 shows each row's state once as a status badge. v0.23 adds a timed action list in details; v0.23.1 shows the latest tool call with its app icon and a live thinking timer on running rows; v0.23.2 names the current step and segments the progress bar by step.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/processes/v0.21.1/mcp/processes",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/processes/v0.34.0/mcp/processes/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/processes/v0.21.1/mcp/processes/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/processes/v0.35.0/mcp/processes",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/processes/v0.35.0/mcp/processes/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/processes/v0.35.0/mcp/processes/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "productivity",
@@ -507,7 +507,7 @@
       ],
       "official": true,
       "category": "productivity",
-      "updated_at": "2026-11-24T19:00:00Z"
+      "updated_at": "2026-12-12T11:24:18Z"
     },
     {
       "name": "fetch",
@@ -867,12 +867,12 @@
     {
       "name": "storage",
       "display_name": "Storage",
-      "version": "0.15.2",
+      "version": "0.16.0",
       "description": "File storage with virtual folders, scoped sharing, and local or S3-compatible backends. Storage 0.15.2 serves dashboard folder pages from the read-only pool so large folders no longer hold up uploads. Storage 0.15.1 supports dashboard thumbnails for JPEGs up to 32 megapixels and adds a selection mode for bulk move, delete, and visibility changes. Select files across pages, confirm deletion, and retry files whose operation could not be confirmed. Includes the upload queue, natural filename sorting, agent file previews, and the file change feed.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/main/mcp/storage",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/storage/v0.15.2/mcp/storage/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/storage/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/storage/v0.16.0/mcp/storage",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/storage/v0.16.0/mcp/storage/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/storage/v0.16.0/mcp/storage/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "storage",
@@ -882,7 +882,7 @@
       ],
       "official": true,
       "category": "storage",
-      "updated_at": "2026-12-06T14:15:11Z"
+      "updated_at": "2026-12-12T11:24:18Z"
     },
     {
       "name": "tables",
@@ -2642,12 +2642,12 @@
     {
       "name": "a2a",
       "display_name": "Agent to Agent",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "description": "Agent-to-agent communication within and between Apteva installations and public A2A agents. A complete network workspace with an overview of active work and issues, searchable agent capabilities, a communication organigram with target-owned access controls, exchange timelines and artifacts, guided connection setup, and discovery checks.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/main/mcp/a2a",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/a2a/v0.7.0/mcp/a2a/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/a2a/v0.7.0/mcp/a2a/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/a2a/v0.8.0/mcp/a2a",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/a2a/v0.8.0/mcp/a2a/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/a2a/v0.8.0/mcp/a2a/ui/icon.svg",
       "tags": [
         "agents",
         "a2a",
@@ -2655,7 +2655,8 @@
         "collaboration"
       ],
       "official": true,
-      "category": "infrastructure"
+      "category": "infrastructure",
+      "updated_at": "2026-12-12T11:24:18Z"
     },
     {
       "name": "builder",
@@ -2682,12 +2683,12 @@
     {
       "name": "conversations",
       "display_name": "Conversations",
-      "version": "0.48.0",
+      "version": "0.49.0",
       "description": "Shared dashboard, exported chat and native mobile conversations with durable Inbox cards, approvals and Telegram routing. Live team shows confirmed routes, final replies, lead transfers and closures for operator chats. Requires Apteva v0.100.44 or later with AppBus activity support.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/main/mcp/conversations",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/conversations/v0.48.0/mcp/conversations/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/conversations/v0.48.0/mcp/conversations/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/conversations/v0.49.0/mcp/conversations",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/conversations/v0.49.0/mcp/conversations/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/conversations/v0.49.0/mcp/conversations/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "chat",
@@ -2697,7 +2698,8 @@
         "telegram"
       ],
       "official": true,
-      "category": "communication"
+      "category": "communication",
+      "updated_at": "2026-12-12T11:24:18Z"
     },
     {
       "name": "turn",
@@ -2831,12 +2833,12 @@
     {
       "name": "missions",
       "display_name": "Missions",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "description": "Bounded work for a team of agents. A mission has an outcome, checks that say when it is done, a budget, a lead agent and a judge. The lead builds the team; a separate judge scores each check. Budgets are targets the team manages: a total in tokens or dollars and a pace per hour or day, shown in every tool reply, with an optional hard stop.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/main/mcp/missions",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/missions/v0.3.0/mcp/missions/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/missions/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/missions/v0.4.0/mcp/missions",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/missions/v0.4.0/mcp/missions/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/missions/v0.4.0/mcp/missions/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "agents",
@@ -2846,7 +2848,8 @@
         "budgets"
       ],
       "official": true,
-      "category": "productivity"
+      "category": "productivity",
+      "updated_at": "2026-12-12T11:24:18Z"
     }
   ]
 }
