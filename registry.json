@@ -2834,12 +2834,12 @@
     {
       "name": "missions",
       "display_name": "Missions",
-      "version": "0.5.0",
-      "description": "Bounded work for a team of agents. A mission has an outcome, checks that say when it is done, a budget, a lead agent and a judge. The lead builds the team; a separate judge scores each check. Budgets are targets the team manages: a total in tokens or dollars and a pace per hour or day, shown in every tool reply, with an optional hard stop. Review a proposed mission before launch. Give Helper the missions.read_project grant to list and inspect missions in a project conversation.",
+      "version": "0.6.0",
+      "description": "Draft missions with Helper, review checks and limits, then launch a team. The lead can verify the work or use an independent reviewer.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/missions/v0.5.0/mcp/missions",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/missions/v0.5.0/mcp/missions/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/missions/v0.5.0/mcp/missions/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/missions/v0.6.0/mcp/missions",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/missions/v0.6.0/mcp/missions/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/missions/v0.6.0/mcp/missions/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "agents",
@@ -2850,7 +2850,7 @@
       ],
       "official": true,
       "category": "productivity",
-      "updated_at": "2026-12-12T14:21:07Z"
+      "updated_at": "2026-12-12T15:05:06Z"
     }
   ]
 }
