@@ -2834,12 +2834,12 @@
     {
       "name": "missions",
       "display_name": "Missions",
-      "version": "0.7.0",
-      "description": "Plan and launch missions with Helper in chat. Track team progress and usage, set optional budgets and let the lead or an independent reviewer verify results.",
+      "version": "0.8.0",
+      "description": "Plan and launch missions with Helper in chat. Change limits, answer team questions and resume work from the same conversation. Track progress and usage with optional budgets.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/missions/v0.7.0/mcp/missions",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/missions/v0.7.0/mcp/missions/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/missions/v0.7.0/mcp/missions/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/missions/v0.8.0/mcp/missions",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/missions/v0.8.0/mcp/missions/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/missions/v0.8.0/mcp/missions/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "agents",
@@ -2850,7 +2850,7 @@
       ],
       "official": true,
       "category": "productivity",
-      "updated_at": "2026-12-12T15:34:17Z"
+      "updated_at": "2026-12-12T15:51:27Z"
     }
   ]
 }
