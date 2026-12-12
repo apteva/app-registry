@@ -2517,11 +2517,11 @@
     {
       "name": "telephony",
       "display_name": "Telephony",
-      "version": "0.37.0",
-      "description": "Voice calls, IVR routing, browser softphone, recordings, native SIP and outside-number forwarding. Version 0.37.0 reduces database work during forwarding and shares recent queue reports across panels. Live callers refresh independently of statistics. Includes 0.36.1 fixes for live call visibility, recording actions, routing drafts and forwarding cleanup.",
+      "version": "0.38.0",
+      "description": "Voice calls, IVR routing, browser softphone, recordings, native SIP and outside-number forwarding. Version 0.38.0 speeds up MP3 conversion with bundled LAME and a WebAssembly fallback. Recording imports adapt to live calls. Monitor queue progress and play stored MP3s directly or select balanced, caller or agent audio.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/telephony/v0.37.0/mcp/telephony",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/telephony/v0.37.0/mcp/telephony/apteva.yaml",
+      "repo": "https://github.com/apteva/apps/tree/telephony/v0.38.0/mcp/telephony",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/telephony/v0.38.0/mcp/telephony/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/telephony/v0.28.0/mcp/telephony/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
@@ -2533,7 +2533,7 @@
       ],
       "official": true,
       "category": "channels",
-      "updated_at": "2026-12-12T08:23:29Z"
+      "updated_at": "2026-12-12T09:14:44Z"
     },
     {
       "name": "testimonials",
