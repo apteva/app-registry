@@ -2,7 +2,7 @@
   "schema": "apteva-registry/v1",
   "name": "Apteva Apps",
   "description": "Curated registry of Apteva Apps. Each entry points at a manifest URL the platform can fetch + install.",
-  "updated_at": "2026-12-12T11:24:18Z",
+  "updated_at": "2026-12-12T14:21:07Z",
   "apps": [
     {
       "name": "operations",
@@ -473,12 +473,12 @@
     {
       "name": "tasks",
       "display_name": "Tasks",
-      "version": "3.7.0",
-      "description": "Durable work, progress, schedules, draft task configuration, required inputs, occurrence execution tracking, and safe recovery for Apteva agents.",
+      "version": "3.8.0",
+      "description": "Durable work, progress, schedules, draft task configuration, required inputs, occurrence execution tracking, and safe recovery for Apteva agents. Live team shows project task counts and status changes. Requires Apteva v0.100.44 or later.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/main/mcp/tasks",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/tasks/v3.7.0/mcp/tasks/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/tasks/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/tasks/v3.8.0/mcp/tasks",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/tasks/v3.8.0/mcp/tasks/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/tasks/v3.8.0/mcp/tasks/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "productivity",
@@ -487,7 +487,8 @@
         "automation"
       ],
       "official": true,
-      "category": "productivity"
+      "category": "productivity",
+      "updated_at": "2026-12-12T14:21:07Z"
     },
     {
       "name": "processes",
@@ -867,12 +868,12 @@
     {
       "name": "storage",
       "display_name": "Storage",
-      "version": "0.16.0",
-      "description": "File storage with virtual folders, scoped sharing, and local or S3-compatible backends. Storage 0.15.2 serves dashboard folder pages from the read-only pool so large folders no longer hold up uploads. Storage 0.15.1 supports dashboard thumbnails for JPEGs up to 32 megapixels and adds a selection mode for bulk move, delete, and visibility changes. Select files across pages, confirm deletion, and retry files whose operation could not be confirmed. Includes the upload queue, natural filename sorting, agent file previews, and the file change feed.",
+      "version": "0.17.0",
+      "description": "File storage with virtual folders, scoped sharing, and local or S3-compatible backends. Storage 0.15.2 serves dashboard folder pages from the read-only pool so large folders no longer hold up uploads. Storage 0.15.1 supports dashboard thumbnails for JPEGs up to 32 megapixels and adds a selection mode for bulk move, delete, and visibility changes. Select files across pages, confirm deletion, and retry files whose operation could not be confirmed. Includes the upload queue, natural filename sorting, agent file previews, and the file change feed. Live team tracks external imports without exposing file URLs.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/storage/v0.16.0/mcp/storage",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/storage/v0.16.0/mcp/storage/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/storage/v0.16.0/mcp/storage/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/storage/v0.17.0/mcp/storage",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/storage/v0.17.0/mcp/storage/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/storage/v0.17.0/mcp/storage/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "storage",
@@ -882,7 +883,7 @@
       ],
       "official": true,
       "category": "storage",
-      "updated_at": "2026-12-12T11:24:18Z"
+      "updated_at": "2026-12-12T14:21:07Z"
     },
     {
       "name": "tables",
@@ -2683,12 +2684,12 @@
     {
       "name": "conversations",
       "display_name": "Conversations",
-      "version": "0.49.0",
-      "description": "Shared dashboard, exported chat and native mobile conversations with durable Inbox cards, approvals and Telegram routing. Live team shows confirmed routes, final replies, lead transfers and closures for operator chats. Requires Apteva v0.100.44 or later with AppBus activity support.",
+      "version": "0.50.0",
+      "description": "Shared dashboard, exported chat and native mobile conversations with durable Inbox cards, approvals and Telegram routing. Live team shows confirmed routes, final replies, lead transfers and closures for operator chats. The dashboard widget supports compact layouts, paged history and correlated replies. Requires Apteva v0.100.44 or later with AppBus activity support.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/conversations/v0.49.0/mcp/conversations",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/conversations/v0.49.0/mcp/conversations/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/conversations/v0.49.0/mcp/conversations/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/conversations/v0.50.0/mcp/conversations",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/conversations/v0.50.0/mcp/conversations/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/conversations/v0.50.0/mcp/conversations/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "chat",
@@ -2699,7 +2700,7 @@
       ],
       "official": true,
       "category": "communication",
-      "updated_at": "2026-12-12T11:24:18Z"
+      "updated_at": "2026-12-12T14:21:07Z"
     },
     {
       "name": "turn",
@@ -2833,12 +2834,12 @@
     {
       "name": "missions",
       "display_name": "Missions",
-      "version": "0.4.0",
-      "description": "Bounded work for a team of agents. A mission has an outcome, checks that say when it is done, a budget, a lead agent and a judge. The lead builds the team; a separate judge scores each check. Budgets are targets the team manages: a total in tokens or dollars and a pace per hour or day, shown in every tool reply, with an optional hard stop.",
+      "version": "0.5.0",
+      "description": "Bounded work for a team of agents. A mission has an outcome, checks that say when it is done, a budget, a lead agent and a judge. The lead builds the team; a separate judge scores each check. Budgets are targets the team manages: a total in tokens or dollars and a pace per hour or day, shown in every tool reply, with an optional hard stop. Review a proposed mission before launch. Give Helper the missions.read_project grant to list and inspect missions in a project conversation.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/missions/v0.4.0/mcp/missions",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/missions/v0.4.0/mcp/missions/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/missions/v0.4.0/mcp/missions/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/missions/v0.5.0/mcp/missions",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/missions/v0.5.0/mcp/missions/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/missions/v0.5.0/mcp/missions/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "agents",
@@ -2849,7 +2850,7 @@
       ],
       "official": true,
       "category": "productivity",
-      "updated_at": "2026-12-12T11:24:18Z"
+      "updated_at": "2026-12-12T14:21:07Z"
     }
   ]
 }
