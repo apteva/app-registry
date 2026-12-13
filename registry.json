@@ -2518,11 +2518,11 @@
     {
       "name": "telephony",
       "display_name": "Telephony",
-      "version": "0.38.0",
-      "description": "Voice calls, IVR routing, browser softphone, recordings, native SIP and outside-number forwarding. Version 0.38.0 speeds up MP3 conversion with bundled LAME and a WebAssembly fallback. Recording imports adapt to live calls. Monitor queue progress and play stored MP3s directly or select balanced, caller or agent audio.",
+      "version": "0.38.1",
+      "description": "Voice calls, IVR routing, browser softphone, recordings, native SIP and outside-number forwarding. Version 0.38.1 lets you search for voice and SMS numbers on any bound carrier account. Purchases, regulatory checks and reconciliation stay with the selected account even if the default changes.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/telephony/v0.38.0/mcp/telephony",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/telephony/v0.38.0/mcp/telephony/apteva.yaml",
+      "repo": "https://github.com/apteva/apps/tree/telephony/v0.38.1/mcp/telephony",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/telephony/v0.38.1/mcp/telephony/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/telephony/v0.28.0/mcp/telephony/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
@@ -2534,7 +2534,7 @@
       ],
       "official": true,
       "category": "channels",
-      "updated_at": "2026-12-12T09:14:44Z"
+      "updated_at": "2026-12-13T15:16:18Z"
     },
     {
       "name": "testimonials",
