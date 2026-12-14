@@ -2519,11 +2519,11 @@
     {
       "name": "telephony",
       "display_name": "Telephony",
-      "version": "0.38.1",
-      "description": "Voice calls, IVR routing, browser softphone, recordings, native SIP and outside-number forwarding. Version 0.38.1 lets you search for voice and SMS numbers on any bound carrier account. Purchases, regulatory checks and reconciliation stay with the selected account even if the default changes.",
+      "version": "0.38.2",
+      "description": "Voice calls, IVR routing, browser softphone, recordings, native SIP and outside-number forwarding. Version 0.38.2 lets you configure external forwarding on existing Telnyx SIP numbers while keeping incoming routing and active calls unchanged.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/telephony/v0.38.1/mcp/telephony",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/telephony/v0.38.1/mcp/telephony/apteva.yaml",
+      "repo": "https://github.com/apteva/apps/tree/telephony/v0.38.2/mcp/telephony",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/telephony/v0.38.2/mcp/telephony/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/telephony/v0.28.0/mcp/telephony/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
@@ -2535,7 +2535,7 @@
       ],
       "official": true,
       "category": "channels",
-      "updated_at": "2026-12-13T15:16:18Z"
+      "updated_at": "2026-12-14T10:45:32Z"
     },
     {
       "name": "testimonials",
