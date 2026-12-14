@@ -950,12 +950,12 @@
     {
       "name": "workflows",
       "display_name": "Workflows",
-      "version": "0.5.2",
-      "description": "Deterministic, on-demand pipelines. A workflow is a YAML/JSON graph of typed steps (http, function, app, integration, emit, branch) with goto-style branching and per-step retry. Triggered by HTTP, manual invocation, or another app's events (the sidecar opens one multiplexed SSE subscription per (source, project) lane); integration steps reach any in-project connection (Pushover, Slack, Resend, ...) by id without operator pre-binding. Per-step audit log so every run is inspectable, retryable, replayable. Strict separation from agents: workflows never call LLMs — if a step needs judgment it sends an event to an agent and the workflow ends. v0.4.9 adds strict pre-run event predicates plus short-circuit and/or conditions for event filters and branches.",
+      "version": "0.5.3",
+      "description": "Build deterministic YAML or JSON workflows with HTTP, function, app, integration, event, and branch steps. Run manually, over HTTP, or from app events. Version 0.5.3 stops retries on cancellation, bounds execution, protects active runs from deletion, and preserves editor drafts during concurrent updates. Replay uses the original version and checks for incomplete data before starting.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/main/mcp/workflows",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/main/mcp/workflows/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/workflows/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/workflows/v0.5.3/mcp/workflows",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/workflows/v0.5.3/mcp/workflows/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/workflows/v0.5.3/mcp/workflows/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "workflows",
@@ -965,7 +965,8 @@
         "agent"
       ],
       "official": true,
-      "category": "infrastructure"
+      "category": "infrastructure",
+      "updated_at": "2026-12-14T07:52:11Z"
     },
     {
       "name": "code",
