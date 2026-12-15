@@ -2,7 +2,7 @@
   "schema": "apteva-registry/v1",
   "name": "Apteva Apps",
   "description": "Curated registry of Apteva Apps. Each entry points at a manifest URL the platform can fetch + install.",
-  "updated_at": "2026-12-15T17:46:02Z",
+  "updated_at": "2026-12-15T18:18:44Z",
   "apps": [
     {
       "name": "operations",
@@ -1036,12 +1036,12 @@
     {
       "name": "content-catalog",
       "display_name": "Content Catalog",
-      "version": "0.6.14",
-      "description": "Coordinate brands, sessions, assets, hosting and publication with provider-neutral audiences, account/group filters, historical evidence, guarded lineage and verified hosting delivery receipts.",
+      "version": "0.7.0",
+      "description": "Track publication history, access and individual offers across destinations. Sync stored Social posts automatically, review media links and compare distribution with explicit coverage.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/content-catalog",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/content-catalog/v0.6.14/mcp/content-catalog/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/content-catalog/v0.6.14/mcp/content-catalog/ui/icon.svg",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/content-catalog/v0.7.0/mcp/content-catalog/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/content-catalog/v0.7.0/mcp/content-catalog/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "media",
@@ -1052,7 +1052,7 @@
       ],
       "official": true,
       "category": "media",
-      "updated_at": "2026-12-07T10:02:20.873516Z"
+      "updated_at": "2026-12-15T18:18:44Z"
     },
     {
       "name": "podcast",
