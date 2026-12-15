@@ -2,7 +2,7 @@
   "schema": "apteva-registry/v1",
   "name": "Apteva Apps",
   "description": "Curated registry of Apteva Apps. Each entry points at a manifest URL the platform can fetch + install.",
-  "updated_at": "2026-12-15T17:05:04Z",
+  "updated_at": "2026-12-15T17:20:50Z",
   "apps": [
     {
       "name": "operations",
@@ -1436,11 +1436,11 @@
     {
       "name": "trading",
       "display_name": "Trading",
-      "version": "0.24.0",
-      "description": "Portfolio management, broker execution and paper trading. Inspect ranked perpetual portfolios, regime decisions, funding, drawdowns and Monte Carlo results in isolated paper books.",
+      "version": "0.25.0",
+      "description": "Portfolio management, broker execution and paper trading. Combine paper strategy targets, inspect dynamic allocations and risk filters, and review Monte Carlo results.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/trading",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/trading/v0.24.0/mcp/trading/apteva.yaml",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/trading/v0.25.0/mcp/trading/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/trading/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
@@ -1457,11 +1457,11 @@
     {
       "name": "strategies",
       "display_name": "Strategies",
-      "version": "0.8.0",
-      "description": "Rule programs, research and paper trading. Rank perpetuals, filter paper baskets by market trend, volatility and breadth, and simulate daily returns. Requires Trading 0.24.0 or later.",
+      "version": "0.9.0",
+      "description": "Rule programs, research and paper trading. Combine ranked strategies using fixed or inverse-volatility weights, filter exposure and simulate portfolio returns. Requires Trading 0.25.0 or later.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/strategies",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/strategies/v0.8.0/mcp/strategies/apteva.yaml",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/strategies/v0.9.0/mcp/strategies/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/strategies/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
