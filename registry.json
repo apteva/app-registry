@@ -2560,12 +2560,12 @@
     {
       "name": "environments",
       "display_name": "Environments",
-      "version": "0.14.0",
-      "description": "Isolated test environments that can run apps by name without a project install, with per-app settings for app copies, run agents that seeds can reference, simulated integrations (trigger provider events, assert on provider state and webhook deliveries), SQL-paginated compact summaries, bounded response sizes, deterministic fixtures, disposable runs, named runtime targets and voice simulation. Version 0.10.0 changes listing to a page object; upgrade Evals to 0.10.0 alongside Environments.",
+      "version": "0.14.1",
+      "description": "Isolated test environments with installed or named apps, simulated integrations, managed MCP servers, agents, web and voice fixtures, assertions and snapshots. Version 0.14.1 improves runtime recovery, seed editing and dashboard performance. Use Evals 0.10.0 or later with the paginated environment list.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/environments/v0.14.0/mcp/environments",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/environments/v0.14.0/mcp/environments/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/environments/v0.14.0/mcp/environments/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/environments/v0.14.1/mcp/environments",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/environments/v0.14.1/mcp/environments/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/environments/v0.14.1/mcp/environments/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "environments",
@@ -2576,7 +2576,7 @@
       ],
       "official": true,
       "category": "developer",
-      "updated_at": "2026-11-21T12:00:00Z"
+      "updated_at": "2026-12-16T08:51:58Z"
     },
     {
       "name": "evals",
