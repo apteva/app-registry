@@ -2,7 +2,7 @@
   "schema": "apteva-registry/v1",
   "name": "Apteva Apps",
   "description": "Curated registry of Apteva Apps. Each entry points at a manifest URL the platform can fetch + install.",
-  "updated_at": "2026-12-16T08:19:11Z",
+  "updated_at": "2026-12-16T08:51:46Z",
   "apps": [
     {
       "name": "operations",
@@ -2581,12 +2581,12 @@
     {
       "name": "evals",
       "display_name": "Evals",
-      "version": "0.10.0",
-      "description": "Behavioral evaluation with paginated saved-environment selectors, on-demand carrier fixture details, unpaused voice targets, durable cancellation and preserved evidence. Version 0.10.0 requires Environments >=0.10.0 and supports its bounded summary listing contract.",
+      "version": "0.11.0",
+      "description": "Evaluate agents in isolated environments with weighted criteria, searchable run history, cancellation, retry controls and per-attempt evidence. Requires Environments >=0.10.0 and LLM >=0.3.0.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/evals/v0.10.0/mcp/evals",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/evals/v0.10.0/mcp/evals/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/evals/v0.10.0/mcp/evals/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/evals/v0.11.0/mcp/evals",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/evals/v0.11.0/mcp/evals/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/evals/v0.11.0/mcp/evals/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "evals",
@@ -2597,7 +2597,7 @@
       ],
       "official": true,
       "category": "developer",
-      "updated_at": "2026-11-14T07:45:28Z"
+      "updated_at": "2026-12-16T08:51:46Z"
     },
     {
       "name": "streaming",
