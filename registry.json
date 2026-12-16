@@ -803,12 +803,12 @@
     {
       "name": "web",
       "display_name": "Web",
-      "version": "0.2.11",
-      "description": "Browser-backed search and public HTML extraction with reusable browser sessions, canonical root cache URLs and observed redirect aliases.",
+      "version": "0.2.12",
+      "description": "Browser-backed search and public HTML extraction. Google results are read from the live page and links resolved in the browser session, with partial results reported.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/web/v0.2.11/mcp/web",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/web/v0.2.11/mcp/web/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/web/v0.2.11/mcp/web/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/web/v0.2.12/mcp/web",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/web/v0.2.12/mcp/web/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/web/v0.2.12/mcp/web/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "browser",
