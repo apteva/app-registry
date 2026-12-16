@@ -2519,11 +2519,11 @@
     {
       "name": "telephony",
       "display_name": "Telephony",
-      "version": "0.40.0",
-      "description": "Voice calls, IVR routing, browser softphone, recordings, native SIP and outside-number forwarding. Version 0.40.0 levels microphone speech and stereo MP3s, prepares WebRTC during ringing and protects automatic pickup from overlapping availability changes.",
+      "version": "0.40.1",
+      "description": "Voice calls, IVR routing, browser softphone, recordings, native SIP and outside-number forwarding. Version 0.40.1 adds an optional pickup speech buffer for incoming calls and waits for the SIP audio sender before reporting media readiness.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/telephony/v0.40.0/mcp/telephony",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/telephony/v0.40.0/mcp/telephony/apteva.yaml",
+      "repo": "https://github.com/apteva/apps/tree/telephony/v0.40.1/mcp/telephony",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/telephony/v0.40.1/mcp/telephony/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/telephony/v0.28.0/mcp/telephony/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
@@ -2535,7 +2535,7 @@
       ],
       "official": true,
       "category": "channels",
-      "updated_at": "2026-12-15T11:39:55Z"
+      "updated_at": "2026-12-16T09:28:12Z"
     },
     {
       "name": "testimonials",
