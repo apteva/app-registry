@@ -950,12 +950,12 @@
     {
       "name": "workflows",
       "display_name": "Workflows",
-      "version": "0.6.0",
-      "description": "Build and run deterministic YAML or JSON workflows with HTTP, functions, apps, integrations, events and branching. Two Home widgets show 24-hour activity, live step progress with app icons, upcoming Jobs schedules and recent results across one or all projects.",
+      "version": "0.7.0",
+      "description": "Build and run deterministic YAML or JSON workflows with HTTP, functions, apps, integrations, events and branching. Two Home widgets show 24-hour activity, live step progress with app icons, upcoming Jobs schedules and recent results across one or all projects. In Live team, the Workflows card lists enabled automations and lights up each step as a run moves through it.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/workflows/v0.6.0/mcp/workflows",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/workflows/v0.6.0/mcp/workflows/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/workflows/v0.6.0/mcp/workflows/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/workflows/v0.7.0/mcp/workflows",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/workflows/v0.7.0/mcp/workflows/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/workflows/v0.7.0/mcp/workflows/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "workflows",
@@ -966,7 +966,7 @@
       ],
       "official": true,
       "category": "infrastructure",
-      "updated_at": "2026-12-15T08:49:28Z"
+      "updated_at": "2026-12-17T07:26:40Z"
     },
     {
       "name": "code",
