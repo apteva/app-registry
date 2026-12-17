@@ -2,7 +2,7 @@
   "schema": "apteva-registry/v1",
   "name": "Apteva Apps",
   "description": "Curated registry of Apteva Apps. Each entry points at a manifest URL the platform can fetch + install.",
-  "updated_at": "2026-12-16T09:01:55Z",
+  "updated_at": "2026-12-17T07:49:05Z",
   "apps": [
     {
       "name": "operations",
@@ -2581,12 +2581,12 @@
     {
       "name": "evals",
       "display_name": "Evals",
-      "version": "0.11.0",
-      "description": "Evaluate agents in isolated environments with weighted criteria, searchable run history, cancellation, retry controls and per-attempt evidence. Requires Environments >=0.10.0 and LLM >=0.3.0.",
+      "version": "0.12.0",
+      "description": "Evaluate agents in isolated environments with weighted criteria, run history and per-attempt evidence, and improve them: draft a better directive from failures, compare it on held-out scenarios, and apply it only on a person's approval. Requires Environments >=0.10.0 and LLM >=0.3.0.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/evals/v0.11.0/mcp/evals",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/evals/v0.11.0/mcp/evals/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/evals/v0.11.0/mcp/evals/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/evals/v0.12.0/mcp/evals",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/evals/v0.12.0/mcp/evals/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/evals/v0.12.0/mcp/evals/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "evals",
@@ -2597,7 +2597,7 @@
       ],
       "official": true,
       "category": "developer",
-      "updated_at": "2026-12-16T08:51:46Z"
+      "updated_at": "2026-12-17T07:49:05Z"
     },
     {
       "name": "streaming",
