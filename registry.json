@@ -50,12 +50,12 @@
     {
       "name": "mobile",
       "display_name": "Mobile",
-      "version": "0.13.1",
-      "description": "Physical Android and iOS automation for Apteva agents and apps. Discover phones, reserve exclusive sessions, navigate websites, install and control apps, inspect screenshots and UI source, and run deterministic smoke tests with saved evidence. Android ADB and Appium backends, native iOS control on a Mac with Xcode (iPhones, iPads and Simulators, no Appium), authenticated remote runners, and a native Apteva panel. Record screens to video with markers (audio with scrcpy or iOS USB capture), export App Store previews, Play promo and social clips with validated presets, and install builds from the App Store, Play Store or TestFlight. Live view uses screenshot polling or live H.264 video with touch input (scrcpy). Includes a shared persistent Keep awake option: Stay awake while charging for Android ADB, and Auto-Lock Never with timeout restoration for native iOS. Adds bounded Android UI observation during animations and verified text replacement/clearing; retains iOS/Android keep awake and recording fixes. Adds guarded Android password entry through private stdin and accessibility ACTION_SET_TEXT, plus image-free source observation and recording exclusion. Retains recording, packaged UI, keep awake, and regular-field replacement. Reports Android selection state (checked, selected, scrollable) in UI source for radio, checkbox and list automation. Immediate stop for sessions, session/action/device events, phone health with automatic pause and resume on reconnect, long-press, drag, any keycode, Unicode replace, wait_for, and baseline/clean for shared phones. Live video recovers on its own after short USB drops. Repeated Android navigation reuses Mobile's Chrome tab. Can be installed globally to share phones between projects, with a per-phone list of allowed projects.",
+      "version": "0.13.2",
+      "description": "Physical Android and iOS automation for Apteva agents and apps. Discover phones, reserve exclusive sessions, navigate websites, install and control apps, inspect screenshots and UI source, and run deterministic smoke tests with saved evidence. Android ADB and Appium backends, native iOS control on a Mac with Xcode (iPhones, iPads and Simulators, no Appium), authenticated remote runners, and a native Apteva panel. Record screens to video with markers (audio with scrcpy or iOS USB capture), export App Store previews, Play promo and social clips with validated presets, and install builds from the App Store, Play Store or TestFlight. Live view uses screenshot polling or live H.264 video with touch input (scrcpy). Includes a shared persistent Keep awake option: Stay awake while charging for Android ADB, and Auto-Lock Never with timeout restoration for native iOS. Adds bounded Android UI observation during animations and verified text replacement/clearing; retains iOS/Android keep awake and recording fixes. Adds guarded Android password entry through private stdin and accessibility ACTION_SET_TEXT, plus image-free source observation and recording exclusion. Retains recording, packaged UI, keep awake, and regular-field replacement. Reports Android selection state (checked, selected, scrollable) in UI source for radio, checkbox and list automation. Immediate stop for sessions, session/action/device events, phone health with automatic pause and resume on reconnect, long-press, drag, any keycode, Unicode replace, wait_for, and baseline/clean for shared phones. Live video recovers on its own after short USB drops. Repeated Android navigation reuses Mobile's Chrome tab. Can be installed globally to share phones between projects, with a per-phone list of allowed projects. Android UI source reports displayed hints so clearing a field can be verified when its placeholder returns.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/mobile/v0.13.1/mcp/mobile",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/mobile/v0.13.1/mcp/mobile/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/mobile/v0.13.1/mcp/mobile/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/mobile/v0.13.2/mcp/mobile",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/mobile/v0.13.2/mcp/mobile/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/mobile/v0.13.2/mcp/mobile/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "mobile",
@@ -69,7 +69,7 @@
       ],
       "official": true,
       "category": "developer",
-      "updated_at": "2026-12-09T11:00:00Z"
+      "updated_at": "2026-12-20T10:10:43Z"
     },
     {
       "name": "sportsbook",
@@ -766,12 +766,12 @@
     {
       "name": "computer",
       "display_name": "Computer",
-      "version": "0.21.0",
-      "description": "Browser and physical mobile automation with persistent session views. In a global install, each project sees only its own saved contexts, sessions, history and recordings, and context names are unique per project. Opening a phone another session holds returns a retryable mobile_device_busy result; wait_seconds (up to 300) waits in a per-phone line where the oldest waiter gets the phone first, across projects. Native screen waits report their own timeouts during screen reads. Android native input recognizes autocomplete and search fields. Android native_tap and native_read take native_container: an ITEM >> PART target is resolved inside the one list entry containing ITEM, so the same control repeated in every feed entry (Comment, Like) can be told apart; native_scroll_to with native_rows=items does the same. Retains native_read_list (items, clickable or text across screens), Unicode native_replace up to 4096 bytes, upload_file phase reporting, video_frames, Android selection, element reads, page diagnostics, masked screenshots, guarded native iOS and Android input, browser recovery and session views.",
+      "version": "0.21.1",
+      "description": "Browser and physical mobile automation with persistent session views. In a global install, each project sees only its own saved contexts, sessions, history and recordings, and context names are unique per project. Opening a phone another session holds returns a retryable mobile_device_busy result; wait_seconds (up to 300) waits in a per-phone line where the oldest waiter gets the phone first, across projects. Native screen waits report their own timeouts during screen reads. Android native input recognizes autocomplete and search fields. Android native_tap and native_read take native_container: an ITEM >> PART target is resolved inside the one list entry containing ITEM, so the same control repeated in every feed entry (Comment, Like) can be told apart; native_scroll_to with native_rows=items does the same. Retains native_read_list (items, clickable or text across screens), Unicode native_replace up to 4096 bytes, upload_file phase reporting, video_frames, Android selection, element reads, page diagnostics, masked screenshots, guarded native iOS and Android input, browser recovery and session views. Android native input treats displayed hints as empty values and keeps them available to screen markers and selectors with Mobile 0.13.2+.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/computer/v0.21.0/mcp/computer",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/computer/v0.21.0/mcp/computer/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/computer/v0.21.0/mcp/computer/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/computer/v0.21.1/mcp/computer",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/computer/v0.21.1/mcp/computer/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/computer/v0.21.1/mcp/computer/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "browser",
@@ -780,7 +780,7 @@
       ],
       "official": true,
       "category": "ui",
-      "updated_at": "2026-12-09T12:52:08Z"
+      "updated_at": "2026-12-20T10:10:43Z"
     },
     {
       "name": "screenshots",
