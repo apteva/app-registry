@@ -1391,12 +1391,12 @@
     {
       "name": "deploy",
       "display_name": "Deploy",
-      "version": "0.35.1",
+      "version": "0.35.2",
       "description": "Build and release services, mobile apps and artifacts locally, with cloud providers or on approved macOS and Linux Instances.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/deploy",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/deploy/v0.35.1/mcp/deploy/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/deploy/v0.35.1/mcp/deploy/ui/icon.svg",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/deploy/v0.35.2/mcp/deploy/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/deploy/v0.35.2/mcp/deploy/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "deploy",
