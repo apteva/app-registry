@@ -2,7 +2,7 @@
   "schema": "apteva-registry/v1",
   "name": "Apteva Apps",
   "description": "Curated registry of Apteva Apps. Each entry points at a manifest URL the platform can fetch + install.",
-  "updated_at": "2026-12-20T10:34:04Z",
+  "updated_at": "2026-12-20T12:04:52Z",
   "apps": [
     {
       "name": "operations",
@@ -990,12 +990,12 @@
     {
       "name": "simulator",
       "display_name": "Apteva Simulator",
-      "version": "0.1.27",
-      "description": "Build and run iOS and Android apps locally or through Instances. Boot a simulator, install and launch builds, capture screenshots, stream the screen and relay supported input. Use it from Apteva Code or the standalone Simulator panel. v0.1.27 adds explicit approval for external Mac and Linux hosts and automatically installs SHA-256 verified workers for ARM64 and AMD64 without requiring Go on the runner.",
+      "version": "0.1.28",
+      "description": "Build and run iOS and Android apps locally or through Instances. Install builds, capture screenshots and control devices from Apteva Code or the Simulator panel. With IDB, v0.1.28 targets 30 FPS at half the native width and height on iOS. Adjust frame rate, scale and JPEG quality in settings. The panel sends input over the live WebSocket with HTTP fallback.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/simulator/v0.1.27/mcp/simulator",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/simulator/v0.1.27/mcp/simulator/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/simulator/v0.1.27/mcp/simulator/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/simulator/v0.1.28/mcp/simulator",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/simulator/v0.1.28/mcp/simulator/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/simulator/v0.1.28/mcp/simulator/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "mobile",
