@@ -2,7 +2,7 @@
   "schema": "apteva-registry/v1",
   "name": "Apteva Apps",
   "description": "Curated registry of Apteva Apps. Each entry points at a manifest URL the platform can fetch + install.",
-  "updated_at": "2026-12-21T08:34:51Z",
+  "updated_at": "2026-12-21T11:12:58Z",
   "apps": [
     {
       "name": "operations",
@@ -1436,11 +1436,11 @@
     {
       "name": "trading",
       "display_name": "Trading",
-      "version": "0.28.0",
-      "description": "Market data, portfolio accounting and execution. Move paper portfolios with verified history and open positions. Requires Strategies 0.12.0 or later for automated paper portfolios.",
+      "version": "0.29.0",
+      "description": "Market data and execution with captured market replay, Python paper checkpoints and independent exposure controls.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/trading",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/trading/v0.28.0/mcp/trading/apteva.yaml",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/trading/v0.29.0/mcp/trading/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/trading/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
@@ -1457,11 +1457,11 @@
     {
       "name": "strategies",
       "display_name": "Strategies",
-      "version": "0.12.0",
-      "description": "Research, backtests, Monte Carlo and forward paper strategies. Validate transferred books and check for overdue market updates. Requires Trading 0.28.0 or later.",
+      "version": "0.13.0",
+      "description": "Rule and Python paper strategies with a versioned editor, walk-forward parameter search, comparison and Monte Carlo. Requires Trading 0.29.0 or later.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/strategies",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/strategies/v0.12.0/mcp/strategies/apteva.yaml",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/strategies/v0.13.0/mcp/strategies/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/strategies/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
