@@ -2,7 +2,7 @@
   "schema": "apteva-registry/v1",
   "name": "Apteva Apps",
   "description": "Curated registry of Apteva Apps. Each entry points at a manifest URL the platform can fetch + install.",
-  "updated_at": "2026-12-20T18:11:48Z",
+  "updated_at": "2026-12-21T08:34:51Z",
   "apps": [
     {
       "name": "operations",
@@ -1983,12 +1983,12 @@
     {
       "name": "instances",
       "display_name": "Instances",
-      "version": "0.22.1",
-      "description": "Compute-host inventory, lifecycle and Server-managed deployments. v0.22.1 raises shared native package storage to 2 GiB by default, adds a configurable disk reserve and reports capacity problems before upload. The Runtime storage tab shows package usage, incomplete uploads and disk space. Existing deployments and packages are preserved.",
+      "version": "0.23.0",
+      "description": "Compute-host inventory, lifecycle and Server-managed deployments. v0.23.0 adds private native apps and executor components on registered Apple silicon Macs with launchd, Mach-O verification, process metrics and FFmpeg discovery. Managed macOS placement requires a Darwin-capable Server.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/instances/v0.22.1/mcp/instances",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/instances/v0.22.1/mcp/instances/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/instances/v0.22.1/mcp/instances/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/instances/v0.23.0/mcp/instances",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/instances/v0.23.0/mcp/instances/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/instances/v0.23.0/mcp/instances/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "compute",
@@ -2006,7 +2006,7 @@
       ],
       "official": true,
       "category": "infrastructure",
-      "updated_at": "2026-12-15T17:05:04Z"
+      "updated_at": "2026-12-21T08:34:51Z"
     },
     {
       "name": "compute",
