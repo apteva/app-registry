@@ -2685,12 +2685,12 @@
     {
       "name": "conversations",
       "display_name": "Conversations",
-      "version": "0.51.0",
-      "description": "Shared dashboard, exported chat and native mobile conversations with durable Inbox cards, approvals and Telegram routing. App views open beside the chat as tabs, and an agent can open one for you. Live team shows confirmed routes, final replies, lead transfers and closures for operator chats. Requires Apteva v0.100.44 or later with AppBus activity support.",
+      "version": "0.52.0",
+      "description": "Shared dashboard, exported chat and native mobile conversations with durable Inbox cards, approvals and Telegram routing. App views open beside the chat as tabs, and an agent can open one for you. Long pasted text is kept as one block the agent reads in full. Live team shows confirmed routes, final replies, lead transfers and closures for operator chats. Requires Apteva v0.100.44 or later with AppBus activity support.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/conversations/v0.51.0/mcp/conversations",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/conversations/v0.51.0/mcp/conversations/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/conversations/v0.51.0/mcp/conversations/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/conversations/v0.52.0/mcp/conversations",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/conversations/v0.52.0/mcp/conversations/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/conversations/v0.52.0/mcp/conversations/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "chat",
