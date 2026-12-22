@@ -2,7 +2,7 @@
   "schema": "apteva-registry/v1",
   "name": "Apteva Apps",
   "description": "Curated registry of Apteva Apps. Each entry points at a manifest URL the platform can fetch + install.",
-  "updated_at": "2026-12-21T14:42:27Z",
+  "updated_at": "2026-12-22T13:57:50Z",
   "apps": [
     {
       "name": "operations",
@@ -990,12 +990,12 @@
     {
       "name": "simulator",
       "display_name": "Apteva Simulator",
-      "version": "0.1.30",
-      "description": "Build and run iOS and Android apps locally or through Instances. Install builds, capture screenshots and control devices from Apteva Code or the Simulator panel. Simulator v0.1.30 shuts down idle devices after 10 minutes by default, cleans up iOS IDB companions and pauses video in hidden tabs. You can change the timeout in settings.",
+      "version": "0.2.0",
+      "description": "Build and run iPhone, iPad, Watch, TV, Vision and Android apps locally or through Instances. Simulator v0.2.0 lists the devices each host can run, lets you choose one or several for a run, and gives each Apple device type its own system version, build and controls. Capture screenshots and control devices from Apteva Code or the Simulator panel.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/simulator/v0.1.30/mcp/simulator",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/simulator/v0.1.30/mcp/simulator/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/simulator/v0.1.30/mcp/simulator/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/simulator/v0.2.0/mcp/simulator",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/simulator/v0.2.0/mcp/simulator/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/simulator/v0.2.0/mcp/simulator/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "mobile",
