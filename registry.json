@@ -1436,11 +1436,11 @@
     {
       "name": "trading",
       "display_name": "Trading",
-      "version": "0.30.0",
-      "description": "Market data, execution and paper ledgers, now with recorded order books, funding and exchange rates across nine venues for paper arbitrage accounts.",
+      "version": "0.31.0",
+      "description": "Market data, execution and paper ledgers, with live prices, order books and funding for every coin on 31 exchanges and eight blockchains, for paper arbitrage accounts.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/trading",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/trading/v0.30.0/mcp/trading/apteva.yaml",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/trading/v0.31.0/mcp/trading/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/trading/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
@@ -1457,11 +1457,11 @@
     {
       "name": "strategies",
       "display_name": "Strategies",
-      "version": "0.14.0",
-      "description": "Rule and Python paper strategies with walk-forward search and Monte Carlo, plus paper arbitrage: scan, backtest and run price and funding differences between crypto venues. Requires Trading 0.30.0 or later.",
+      "version": "0.15.0",
+      "description": "Rule and Python paper strategies with walk-forward search and Monte Carlo, plus paper arbitrage: search every coin on 31 exchanges for price and funding differences, check them and test them on paper. Requires Trading 0.31.0 or later.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/strategies",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/strategies/v0.14.0/mcp/strategies/apteva.yaml",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/strategies/v0.15.0/mcp/strategies/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/strategies/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
