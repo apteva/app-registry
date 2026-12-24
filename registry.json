@@ -2519,11 +2519,11 @@
     {
       "name": "telephony",
       "display_name": "Telephony",
-      "version": "0.41.0",
-      "description": "Voice calls, IVR routing, browser softphone, recordings, native SIP and external forwarding. Version 0.41.0 lets operators publish line prefixes and delegate new adviser lines, listening and coaching through MCP without republishing flows.",
+      "version": "0.42.0",
+      "description": "Voice calls, IVR routing, browser softphone, recordings, native SIP and external forwarding. Version 0.42.0 fixes adviser audio that could stay silent until hang-up, keeps recordings that were cut short, adds a searchable call list and dialing rules for ordinary calls, and repairs voicemail, transfer and opening-hours handling. Version 0.41.0 lets operators publish line prefixes and delegate new adviser lines, listening and coaching through MCP without republishing flows.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/telephony/v0.41.0/mcp/telephony",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/telephony/v0.41.0/mcp/telephony/apteva.yaml",
+      "repo": "https://github.com/apteva/apps/tree/telephony/v0.42.0/mcp/telephony",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/telephony/v0.42.0/mcp/telephony/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/telephony/v0.28.0/mcp/telephony/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
@@ -2535,7 +2535,7 @@
       ],
       "official": true,
       "category": "channels",
-      "updated_at": "2026-12-20T16:00:53Z"
+      "updated_at": "2026-12-24T13:18:42Z"
     },
     {
       "name": "testimonials",
