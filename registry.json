@@ -868,12 +868,12 @@
     {
       "name": "storage",
       "display_name": "Storage",
-      "version": "0.18.0",
-      "description": "File storage with virtual folders, scoped sharing, and local or S3-compatible backends. Storage 0.18.0 uploads whole folders from the folder picker or by drag and drop and keeps their subfolders. Storage 0.15.2 serves dashboard folder pages from the read-only pool so large folders no longer hold up uploads. Storage 0.15.1 supports dashboard thumbnails for JPEGs up to 32 megapixels and adds a selection mode for bulk move, delete, and visibility changes. Select files across pages, confirm deletion, and retry files whose operation could not be confirmed. Includes the upload queue, natural filename sorting, agent file previews, and the file change feed. Live team tracks external imports without exposing file URLs.",
+      "version": "0.18.1",
+      "description": "File storage with virtual folders, scoped sharing, and local or S3-compatible backends. Storage 0.18.1 shows times in your timezone, turns phone photos upright, refuses folder renames that would merge two folders, shows share links in a dialog, and makes deletes and folder pages much faster. Upload whole folders from the folder picker or by drag and drop, select files across pages for bulk move, delete and visibility changes, and preview files. Live team tracks external imports without exposing file URLs.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/storage/v0.18.0/mcp/storage",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/storage/v0.18.0/mcp/storage/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/storage/v0.18.0/mcp/storage/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/storage/v0.18.1/mcp/storage",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/storage/v0.18.1/mcp/storage/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/storage/v0.18.1/mcp/storage/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "storage",
@@ -883,7 +883,7 @@
       ],
       "official": true,
       "category": "storage",
-      "updated_at": "2026-12-17T09:05:33Z"
+      "updated_at": "2026-12-24T13:38:56Z"
     },
     {
       "name": "tables",
