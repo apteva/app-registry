@@ -2,7 +2,7 @@
   "schema": "apteva-registry/v1",
   "name": "Apteva Apps",
   "description": "Curated registry of Apteva Apps. Each entry points at a manifest URL the platform can fetch + install.",
-  "updated_at": "2026-12-28T10:46:08Z",
+  "updated_at": "2026-12-28T10:57:31Z",
   "apps": [
     {
       "name": "operations",
@@ -1983,12 +1983,12 @@
     {
       "name": "instances",
       "display_name": "Instances",
-      "version": "0.24.0",
+      "version": "0.24.1",
       "description": "Compute-host inventory, lifecycle and Server-managed deployments. v0.24.0 pauses and resumes public SSH on tunnel machines without contacting them, keeping the same port and limits. Apps can send a command its standard input, so secrets stay out of the command line. The public SSH connection limit now counts each customer once.",
       "author": "Apteva",
-      "repo": "https://github.com/apteva/apps/tree/instances/v0.24.0/mcp/instances",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/instances/v0.24.0/mcp/instances/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/instances/v0.24.0/mcp/instances/ui/icon.svg",
+      "repo": "https://github.com/apteva/apps/tree/instances/v0.24.1/mcp/instances",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/instances/v0.24.1/mcp/instances/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/instances/v0.24.1/mcp/instances/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "compute",
@@ -2006,7 +2006,7 @@
       ],
       "official": true,
       "category": "infrastructure",
-      "updated_at": "2026-12-28T10:46:08Z"
+      "updated_at": "2026-12-28T10:57:31Z"
     },
     {
       "name": "compute",
