@@ -1349,8 +1349,8 @@
     {
       "name": "email-checker",
       "display_name": "Email Checker",
-      "version": "0.5.2",
-      "description": "Standalone email validation with RFC-correct MX and A/AAAA routing, Null MX detection, multi-MX SMTP probing, generated-recipient catch-all detection, retry-aware temporary failure handling, typo suggestions, and disposable, free, and role classification. Catch-all domains remain routable and allowed with an explicitly unverified mailbox status, while role accounts remain informational. SMTP policy, reputation, authentication, and anti-abuse blocks remain inconclusive instead of invalidating a mailbox. Optional bound verification providers return one normalized result without storing verification data.",
+      "version": "0.5.3",
+      "description": "Checks email syntax, MX and A/AAAA routes, disposable domains and common typos. Optional SMTP verification compares the recipient with a random address on the same connection. Catch-all domains, policy blocks and conflicting replies stay unverified. Choose a connected provider for an optional fallback when a check is blocked or inconclusive. Provider calls may use credits. Results include mailbox_verified and the underlying checks.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/email-checker",
       "manifest_url": "https://raw.githubusercontent.com/apteva/apps/main/mcp/email-checker/apteva.yaml",
