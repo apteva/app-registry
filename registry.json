@@ -2,7 +2,7 @@
   "schema": "apteva-registry/v1",
   "name": "Apteva Apps",
   "description": "Curated registry of Apteva Apps. Each entry points at a manifest URL the platform can fetch + install.",
-  "updated_at": "2026-12-30T11:05:31Z",
+  "updated_at": "2026-12-30T11:44:56Z",
   "apps": [
     {
       "name": "operations",
@@ -908,8 +908,8 @@
     {
       "name": "jobs",
       "display_name": "Jobs",
-      "version": "0.2.0",
-      "description": "Scheduled-job runner for one-time, interval, cron, and deterministic randomized daily-window work. Dispatches platform-authorized sibling app tools, external HTTP targets, or agent events with bounded concurrency, reclaimable leases, retries, occurrence-specific idempotency, execution metadata, previews, and retained run history.",
+      "version": "0.3.0",
+      "description": "Scheduled-job runner for one-time, interval, cron, and deterministic randomized daily-window work. Dispatches platform-authorized sibling app tools, external HTTP targets, or agent events with bounded concurrency, reclaimable leases, retries, occurrence-specific idempotency, execution metadata, previews, and retained run history. v0.2.0 adds pause and resume. v0.3.0 adds job.failed, job.missed and job.recovered events for alerting, with the job name, error, failures in a row and expected and actual run times; repeats are limited and paused time never counts as missed.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/jobs",
       "manifest_url": "https://raw.githubusercontent.com/apteva/apps/main/mcp/jobs/apteva.yaml",
@@ -924,7 +924,7 @@
       ],
       "official": true,
       "category": "infrastructure",
-      "updated_at": "2026-09-05T09:58:22Z"
+      "updated_at": "2026-12-30T11:44:56Z"
     },
     {
       "name": "functions",
