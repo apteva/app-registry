@@ -2307,12 +2307,12 @@
     {
       "name": "seo",
       "display_name": "SEO",
-      "version": "0.10.0",
-      "description": "Google and YouTube SEO research for domains, keywords, rankings and backlinks. Compare competing articles, group referring domains and track link changes. DataForSEO imports support pagination, progress, per-domain spending limits and optional monthly refreshes. Includes a shared keyword library, rank tracking and manual YepAPI imports.",
+      "version": "0.11.0",
+      "description": "Google and YouTube SEO research, rank tracking and backlink monitoring. Schedule Google keyword inventories by market with per-domain spending limits. Review ranking changes, page visibility and opportunities with cached competitor backlink comparisons. Includes a shared keyword library and manual YepAPI imports.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/seo",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/seo/v0.10.0/mcp/seo/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/seo/v0.10.0/mcp/seo/ui/icon.svg",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/seo/v0.11.0/mcp/seo/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/seo/v0.11.0/mcp/seo/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "seo",
