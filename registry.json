@@ -1122,12 +1122,12 @@
     {
       "name": "media-studio",
       "display_name": "Media Studio",
-      "version": "0.13.0",
-      "description": "Generate and edit images, video, audio, music and talking avatars. The Music tab and shared media tools support Eleven Music v2.5 and legacy v1 plans, Mureka V9.6 vocals and instrumentals, Lyria 4 reference audio and multi-turn edits, and Suno through OAuth and hosted MCP. Track queued songs in the gallery and save results to Storage. Use the updated music integrations and a server with the Suno adapter.",
+      "version": "0.13.1",
+      "description": "Generate and edit images, video, audio, music and talking avatars. HeyGen Avatar 6 and Turbo support 1080p and 2K estimates with optional Fast processing at twice the standard rate. The Music tab and shared media tools support Eleven Music v2.5 and legacy v1 plans, Mureka V9.6 vocals and instrumentals, Lyria 4 reference audio and multi-turn edits, and Suno through OAuth and hosted MCP. Track queued songs in the gallery and save results to Storage. Use the updated music integrations and a server with the Suno adapter.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/media-studio",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/media-studio/v0.13.0/mcp/media-studio/apteva.yaml",
-      "icon": "https://raw.githubusercontent.com/apteva/apps/media-studio/v0.13.0/mcp/media-studio/ui/icon.svg",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/media-studio/v0.13.1/mcp/media-studio/apteva.yaml",
+      "icon": "https://raw.githubusercontent.com/apteva/apps/media-studio/v0.13.1/mcp/media-studio/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
         "ai",
@@ -1139,7 +1139,7 @@
       ],
       "official": true,
       "category": "ai",
-      "updated_at": "2026-12-30T08:18:15Z"
+      "updated_at": "2026-12-30T10:22:34Z"
     },
     {
       "name": "persona-studio",
