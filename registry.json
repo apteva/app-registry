@@ -2,7 +2,7 @@
   "schema": "apteva-registry/v1",
   "name": "Apteva Apps",
   "description": "Curated registry of Apteva Apps. Each entry points at a manifest URL the platform can fetch + install.",
-  "updated_at": "2026-12-30T11:44:56Z",
+  "updated_at": "2026-12-31T09:52:48Z",
   "apps": [
     {
       "name": "operations",
@@ -1961,7 +1961,7 @@
     {
       "name": "docs",
       "display_name": "Documents",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "description": "Craft project-isolated, client-facing PDFs and lead magnets from reusable Markdown templates. Includes a starter-driven editor with live previews, Go-template variables, A4/Letter/Legal output, tables and Storage-backed images, resource-scoped agent permissions, strict input and image safety limits, and a paginated render audit trail. Finished PDFs are stored as stable Storage files. Every PDF is also a readable document: renders keep their text and signature-marker positions, uploaded PDFs can be imported, and agents read or full-text search documents without opening a PDF.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/docs",
