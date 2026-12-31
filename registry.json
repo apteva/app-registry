@@ -2,7 +2,7 @@
   "schema": "apteva-registry/v1",
   "name": "Apteva Apps",
   "description": "Curated registry of Apteva Apps. Each entry points at a manifest URL the platform can fetch + install.",
-  "updated_at": "2026-12-31T09:52:48Z",
+  "updated_at": "2026-12-31T10:08:33Z",
   "apps": [
     {
       "name": "operations",
@@ -824,8 +824,8 @@
     {
       "name": "signatures",
       "display_name": "Signatures",
-      "version": "0.6.0",
-      "description": "Send Storage PDFs for electronic signature with visual field placement: drag signature/date/text boxes onto rendered pages in the dashboard, and signers see those boxes overlaid on the document at their exact positions. Signatures can be typed or drawn; drawn marks are stamped into the completed PDF as images. Signers and approvers who sign at the same time or in order, secure links, optional Messaging invitations, completed PDF and audit JSON back to Storage. Completed PDFs are digitally sealed with a certification signature that Acrobat validates and any edit breaks (AATL certificate or per-install self-signed seal). Saved layouts place recipients and fields automatically for recurring documents like model releases. Every agreement is readable: agents read an envelope's text page by page, and with Documents installed envelopes link to a readable document and can be created from a template whose signature markers place the fields.",
+      "version": "0.7.0",
+      "description": "Send PDFs for electronic signature with drag-and-drop fields, saved layouts and sequential or parallel signing. Signers can type or draw their signature and review the rendered PDF before confirming. Completed agreements are digitally sealed and keep their original page count by default. Configure a separate private completion certificate, an appended certificate or both. Access the signed PDF and audit trail from the envelope. Documents integration supports readable agreements and templates, and Messaging can send invitations and reminders.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/signatures",
       "manifest_url": "https://raw.githubusercontent.com/apteva/apps/main/mcp/signatures/apteva.yaml",
@@ -840,7 +840,7 @@
       ],
       "official": true,
       "category": "productivity",
-      "updated_at": "2026-08-09T00:00:00Z"
+      "updated_at": "2026-12-31T10:08:33Z"
     },
     {
       "name": "database",
