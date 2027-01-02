@@ -2,7 +2,7 @@
   "schema": "apteva-registry/v1",
   "name": "Apteva Apps",
   "description": "Curated registry of Apteva Apps. Each entry points at a manifest URL the platform can fetch + install.",
-  "updated_at": "2026-12-31T10:08:33Z",
+  "updated_at": "2027-01-02T08:22:41Z",
   "apps": [
     {
       "name": "operations",
@@ -397,8 +397,8 @@
     {
       "name": "stocks",
       "display_name": "Stocks",
-      "version": "0.7.4",
-      "description": "Explore + screen the S&P 1500 (every Dividend Aristocrat & King) backed by Yahoo Finance. Min/max filters on market cap, dividend yield, payout ratio, P/E, and 5-year dividend growth; smart watchlists (rule-driven, manual, or hybrid) with live membership; per-stock quote, price chart, dividend history. Read-only: never places orders, holds no ledger. Free Yahoo public endpoints, no API key. v0.7.4 adds Stocks's adaptive themed icon and updates the app to the current Apteva app SDK.",
+      "version": "1.0.0",
+      "description": "Screen stocks by market cap, yield, payout, P/E and dividend growth. Save screens and manage project watchlists. Stocks 1.0 adds sortable columns, sparklines, mobile cards, interactive price and dividend growth charts, and clearer indicators for stale or incomplete data. Uses Yahoo Finance without an API key. Never places orders.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/stocks",
       "manifest_url": "https://raw.githubusercontent.com/apteva/apps/main/mcp/stocks/apteva.yaml",
@@ -412,7 +412,8 @@
         "research"
       ],
       "official": true,
-      "category": "finance"
+      "category": "finance",
+      "updated_at": "2027-01-02T08:22:41Z"
     },
     {
       "name": "taxes",
