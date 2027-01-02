@@ -1811,11 +1811,11 @@
     {
       "name": "bills",
       "display_name": "Bills",
-      "version": "0.5.0",
-      "description": "Supplier bills, approvals and recorded payments, with source obligations, credits, refunds and reversals. v0.4.0 makes money events reliable: payment, refund and reversal amounts on events with stable event IDs, events for bills created already paid, delivery through a transactional outbox, and an operator route to republish past payments. Includes the Spending dashboard widget for project and All projects Home. Agent project grants allow a global Bills install to work in chosen or all editable projects. Includes PDF and image OCR, partial payments, durable retry keys and supporting documents. Creating a bill never pays it.",
+      "version": "0.6.0",
+      "description": "Manage supplier invoices, OCR, approvals, scheduled payments, credits and refunds. Bills v0.6.0 adds a dashboard with balances by currency, bulk approval and scheduling, searchable activity, and faster event history. Records payments without moving money.",
       "author": "Apteva",
       "repo": "https://github.com/apteva/apps/tree/main/mcp/bills",
-      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/bills/v0.5.0/mcp/bills/apteva.yaml",
+      "manifest_url": "https://raw.githubusercontent.com/apteva/apps/bills/v0.6.0/mcp/bills/apteva.yaml",
       "icon": "https://raw.githubusercontent.com/apteva/apps/main/mcp/bills/ui/icon.svg",
       "icon_style": "monochrome",
       "tags": [
